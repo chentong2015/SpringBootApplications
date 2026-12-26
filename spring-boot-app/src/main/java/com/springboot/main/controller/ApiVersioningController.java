@@ -1,4 +1,4 @@
-package com.springboot.main.controller.versioning;
+package com.springboot.main.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
